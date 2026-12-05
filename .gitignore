@@ -1,0 +1,3 @@
+*.class
+bin/
+data/audit_trail.csv
